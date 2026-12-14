@@ -3,7 +3,7 @@ pandas==3.1.2
 scipy==1.18.1
 scikit-learn==1.10.0
 matplotlib==3.11.2
-notebook==7.6.6
+notebook==7.7.0
 # Dev tools
 mypy==2.4.1
 pytest==9.2.0
